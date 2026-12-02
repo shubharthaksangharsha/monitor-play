@@ -99,3 +99,9 @@ config it would write and changes nothing. `preset` can be `default`,
 A tool call is: run the command, read the JSON, and treat `"ok": false` as a
 failure. The error text is also on stderr. Do not parse Hyprland's own output
 when this JSON is available.
+
+## Support
+
+[Buy me a coffee](https://ko-fi.com/devshubh) if this saves you some time.
+
+Bugs, errors, or anything else: open **Contact** on [freepte.devshubh.me](https://freepte.devshubh.me). The message comes straight to me. You can also open an issue on this repo.
