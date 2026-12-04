@@ -5,7 +5,7 @@ Drag the screens, pick a resolution and refresh rate, and apply. The same
 settings are a JSON API, so an agent can read and change the layout without
 opening the window.
 
-[![Buy me a coffee](https://img.shields.io/badge/Donate-Buy%20me%20a%20coffee-ff5e5b?logo=kofi&logoColor=white)](https://ko-fi.com/devshubh)
+<a href="https://ko-fi.com/devshubh"><img src="docs/donate.svg" alt="Buy me a coffee on Ko-fi"></a>
 
 ![Monitor Play over the desktop](docs/ui.jpg)
 
