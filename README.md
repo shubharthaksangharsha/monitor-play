@@ -5,6 +5,8 @@ Drag the screens, pick a resolution and refresh rate, and apply. The same
 settings are a JSON API, so an agent can read and change the layout without
 opening the window.
 
+[![Buy me a coffee](https://img.shields.io/badge/Donate-Buy%20me%20a%20coffee-ff5e5b?logo=kofi&logoColor=white)](https://ko-fi.com/devshubh)
+
 ![Monitor Play over the desktop](docs/ui.jpg)
 
 Each mode is marked with what it does on that panel:
@@ -100,8 +102,9 @@ A tool call is: run the command, read the JSON, and treat `"ok": false` as a
 failure. The error text is also on stderr. Do not parse Hyprland's own output
 when this JSON is available.
 
-## Support
+## Donate
 
-[Buy me a coffee](https://ko-fi.com/devshubh) if this saves you some time.
+If Monitor Play saves you time, you can
+[buy me a coffee on Ko-fi](https://ko-fi.com/devshubh).
 
 Bugs, errors, or anything else: open **Contact** on [freepte.devshubh.me](https://freepte.devshubh.me). The message comes straight to me. You can also open an issue on this repo.
